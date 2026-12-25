@@ -1047,7 +1047,7 @@ function renderConcerts(){
   var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   var upcoming=OFFICIAL_CONCERTS.filter(function(c){
     var p=(c.end||c.start).split("-").map(Number);
-    return new Date(p[0],p[1]-1,p[2])>=today;
+    return new Date(p[0],p[1]-1,p[2]+2)>=today;
   }).sort(function(a,b){return a.start<b.start?-1:1;});
   /* 平常「重要日期倒數」在上、「官方演唱會訊息」在下；
      只要有未過期的台灣場次，演唱會訊息自動排到最上面。 */
