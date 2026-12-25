@@ -1029,7 +1029,7 @@ function titleWithInSecondLine(title){
   return '<span class="event-name">'+esc(m[1])+'</span><br><span class="in-city">'+esc(m[2])+"&nbsp;"+esc(m[3]).replace(/ /g,"&nbsp;")+"</span>";
 }
 var OFFICIAL_CONCERTS=[
- {start:"2026-12-25",end:"2026-12-25",time:"2026.12.25（五）",title:"SBS 歌謠大戰 in SEOUL",kind:"歌謠祭",city:"首爾",country:"韓國",venue:"",taiwan:false,note:"申惟擔任 MC。",sourceLabel:"官方公告",sourceUrl:"https://www.sbs.co.kr/"},
+ {start:"2026-12-25",end:"2026-12-25",time:"2026.12.25（五）",keepDays:2,title:"SBS 歌謠大戰 in SEOUL",kind:"歌謠祭",city:"首爾",country:"韓國",venue:"",taiwan:false,note:"申惟擔任 MC。",sourceLabel:"官方公告",sourceUrl:"https://www.sbs.co.kr/"},
  {start:"2026-12-31",end:"2026-12-31",time:"2026.12.31（四）",title:"MBC 歌謠大祭典 in SEOUL",kind:"歌謠祭",city:"首爾",country:"韓國",venue:"",taiwan:false,note:"道勳擔任 MC。",sourceLabel:"官方公告",sourceUrl:"https://www.imbc.com/"},
  {start:"2027-03-13",end:"2027-03-14",time:"2027.03.13（六）– 03.14（日），兩日皆 OPEN 15:30／START 17:30",
   title:"2027 SHOW! 音楽中心 in JAPAN",kind:"聯合演唱會",
@@ -1047,7 +1047,7 @@ function renderConcerts(){
   var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   var upcoming=OFFICIAL_CONCERTS.filter(function(c){
     var p=(c.end||c.start).split("-").map(Number);
-    return new Date(p[0],p[1]-1,p[2]+2)>=today;
+    return new Date(p[0],p[1]-1,p[2]+(c.keepDays||1))>=today;
   }).sort(function(a,b){return a.start<b.start?-1:1;});
   /* 平常「重要日期倒數」在上、「官方演唱會訊息」在下；
      只要有未過期的台灣場次，演唱會訊息自動排到最上面。 */
