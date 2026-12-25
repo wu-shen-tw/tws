@@ -493,7 +493,7 @@ footer .credit{margin-top:.375rem;font-size:1rem}
     <div class="wrap" style="padding-bottom:2.5rem">
       <section id="concertSection" aria-label="官方演唱會訊息">
         <div class="section-title"><p class="hand">Official Concerts</p><h2 class="hand-tc">官方演唱會訊息</h2></div>
-        <p class="lede">無論國家地區，官方公布的演唱會都列在這裡，依日期排序；台灣場次以 ★台灣 特別標記。TWS 專場演唱會目前查無新場次公布（最近一次巡演已於 2026.10.24 在高雄收官），以下為已官方公布、TWS 確定出演的聯合演唱會。查證於 2026 年 12 月 22 日。</p>
+        <p class="lede">無論國家地區，官方公布的演唱會都列在這裡，依日期排序；台灣場次以 ★台灣 特別標記。TWS 專場演唱會目前查無新場次公布（最近一次巡演已於 2026.10.24 在高雄收官），以下為已官方公布、TWS 確定出演的聯合演唱會。查證於 2026 年 12 月 26 日。</p>
         <div id="concertList"></div>
       </section>
 
@@ -502,7 +502,7 @@ footer .credit{margin-top:.375rem;font-size:1rem}
         <ul class="dates-grid" id="datesGrid"></ul>
         <div class="section-title"><p class="hand">Timeline</p><h2 class="hand-tc">一路走來</h2></div>
         <ol class="timeline" id="timeline"></ol>
-        <p class="note">資料查證於 2026 年 12 月 22 日；演唱會訊息以官方公告為準，有新公布時更新「官方演唱會訊息」。</p>
+        <p class="note">資料查證於 2026 年 12 月 26 日；演唱會訊息以官方公告為準，有新公布時更新「官方演唱會訊息」。</p>
       </section>
 
       <section aria-label="我的收藏">
@@ -1029,6 +1029,8 @@ function titleWithInSecondLine(title){
   return '<span class="event-name">'+esc(m[1])+'</span><br><span class="in-city">'+esc(m[2])+"&nbsp;"+esc(m[3]).replace(/ /g,"&nbsp;")+"</span>";
 }
 var OFFICIAL_CONCERTS=[
+ {start:"2026-12-25",end:"2026-12-25",time:"2026.12.25（五）",title:"SBS 歌謠大戰 in SEOUL",kind:"歌謠祭",city:"首爾",country:"韓國",venue:"",taiwan:false,note:"申惟擔任 MC。",sourceLabel:"官方公告",sourceUrl:"https://www.sbs.co.kr/"},
+ {start:"2026-12-31",end:"2026-12-31",time:"2026.12.31（四）",title:"MBC 歌謠大祭典 in SEOUL",kind:"歌謠祭",city:"首爾",country:"韓國",venue:"",taiwan:false,note:"道勳擔任 MC。",sourceLabel:"官方公告",sourceUrl:"https://www.imbc.com/"},
  {start:"2027-03-13",end:"2027-03-14",time:"2027.03.13（六）– 03.14（日），兩日皆 OPEN 15:30／START 17:30",
   title:"2027 SHOW! 音楽中心 in JAPAN",kind:"聯合演唱會",
   city:"埼玉縣所澤市",country:"日本",venue:"Belluna Dome（ベルーナドーム）",taiwan:false,
