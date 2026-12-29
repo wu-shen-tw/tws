@@ -553,7 +553,7 @@ html{-webkit-text-size-adjust:100%}body{padding-bottom:90px}.bottomnav{position:
     <p class="hand">24/7 WITH 42</p>
     <p>非官方追星日誌 · 資料來源：中文維基百科、KPOP DISCOVER、Kpop Profiles 作品列表、Oricon、演唱會主辦官方新聞稿，查證於 2026.12.22 · 照片為官方概念照 · 專輯封面為官方發行封面 · cover 封面圖與特別舞台影片為官方 YouTube · 成員簽名取自 TWS × D'ICON 簽名卡</p>
     <p>本網站供42免費檢視，非營利為目的！</p>
-    <p>最新更新日期：2026.12.28</p>
+    <p>最新更新日期：2026.12.29</p>
     <p class="credit hand-tc">烏士賢製作</p>
   </footer>
 </main>
@@ -911,7 +911,7 @@ document.getElementById("membersGrid").innerHTML=MEMBERS.map(function(m){
   return '<article class="card member"><div class="photo">'+
     '<img loading="lazy" src="'+m.img+'" alt="'+esc(m.name)+" "+esc(m.en)+' 概念照" loading="lazy">'+
     (m.bias?'<span class="bias-badge">★ 本命</span>':"")+"</div>"+
-    '<div class="body"><h3 class="hand-tc"><img loading="lazy" src="'+m.doll+'" alt="" style="width:3rem;height:3rem;object-fit:contain;vertical-align:middle;margin:-0.5rem 0;object-fit:contain;vertical-align:-0.6rem;margin-right:.3rem;display:inline-block"><span class="name">'+esc(m.name)+'</span>'+
+    '<div class="body"><h3 class="hand-tc"><a href="'+({SHINYU:"https://weverse.io/tws/profile/44e29f1d7d5a64908dc4674a53e53d97",DOHOON:"https://weverse.io/tws/profile/60850da603dbf3100b99e3fb8bfebd22",YOUNGJAE:"https://weverse.io/tws/profile/e723eec4e101dde82c9b667e331717c0",HANJIN:"https://weverse.io/tws/profile/28ae5134bc3df2cd8d2e9e2c0727d825",JIHOON:"https://weverse.io/tws/profile/b4616d4a39d0aba20d84e9136d94de00",KYUNGMIN:"https://weverse.io/tws/profile/a3a1fabc990273da34d93c9b7a5f4cf1"}[m.en]||"#")+'" target="_blank" rel="noopener" title="到 '+esc(m.name)+' 的 Weverse" style="display:inline-block"><img loading="lazy" src="'+m.doll+'" alt="'+esc(m.name)+' 娃娃（點我到 Weverse）" style="width:3rem;height:3rem;object-fit:contain;vertical-align:middle;margin:-0.5rem 0;object-fit:contain;vertical-align:-0.6rem;margin-right:.3rem;display:inline-block"></a><span class="name">'+esc(m.name)+'</span>'+
     '<img loading="lazy" class="sig" src="'+m.sig+'" alt="'+esc(m.name)+"（"+esc(m.en)+'）親筆簽名" loading="lazy"></h3>'+
     '<p class="pos">'+esc(m.kr)+" · "+esc(m.position)+"</p>"+
     "<dl>"+
